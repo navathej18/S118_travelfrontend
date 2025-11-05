@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import '../style/payment.css';
@@ -102,7 +101,7 @@ export default function Payment() {
     localStorage.setItem('bookingHistory', JSON.stringify(history));
 
     alert(`Payment successful for ${name} - Total: ₹${totalAmount}`);
-navigate('/');
+navigate('/booking');
 
   };
 
